@@ -41,3 +41,12 @@ h2 {
   color: #fa8900;
   font-size: 32px;
 }
+.cards {
+  display: flex;
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 16px;
+}
